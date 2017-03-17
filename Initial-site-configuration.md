@@ -1,10 +1,8 @@
 # Initial setup
 ## Virtual host
 
-Create apache conf file in /etc/apache2/sites-available/
-sudo vim 001-catrineta.conf
-
-
+1. Create apache conf file in /etc/apache2/sites-available/
+$ sudo vim 001-catrineta.conf
 
 `<VirtualHost *:80>`
 
@@ -25,3 +23,8 @@ sudo vim 001-catrineta.conf
 
 `</VirtualHost>`
 
+2. Create alias for conf
+$ sudo a2ensite 001-catrineta.conf 
+
+3. Restart apache
+$ sudo service apache2 reload
