@@ -3,6 +3,7 @@
 
 Create apache conf file in /etc/apache2/sites-available/
 sudo vim 001-catrineta.conf
+
 ...
 <VirtualHost *:80>
     ServerName catrineta.intra
