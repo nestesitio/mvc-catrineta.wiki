@@ -6,9 +6,9 @@ sudo vim 001-catrineta.conf
 
 
 
-`<VirtualHost *:80>
+`<VirtualHost *:80>`
 
-    ServerName catrineta.intra`
+    `ServerName catrineta.intra`
 
     `DocumentRoot "/var/www/catrineta/public"`
     `DirectoryIndex index.php`
