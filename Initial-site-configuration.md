@@ -11,8 +11,8 @@ git clone https://github.com/nestesitio/mvc-catrineta.git catrineta/
 $ sudo vim 001-catrineta.conf
 
 ...
-<VirtualHost *:80>
 
+<VirtualHost *:80>
     ServerName catrineta.intra
 
     DocumentRoot "/var/www/catrineta/public"
@@ -27,8 +27,8 @@ $ sudo vim 001-catrineta.conf
         AllowOverride All
         Allow from All
     </directory>
-
 </VirtualHost>
+
 ...
 
 3. Create alias for conf
