@@ -1,7 +1,10 @@
 # Initial setup
 ## Virtual host
 
-1. Create apache conf file in /etc/apache2/sites-available/
+1. Git clone your project
+git clone https://github.com/nestesitio/mvc-catrineta.git catrineta/
+
+2. Create apache conf file in /etc/apache2/sites-available/
 $ sudo vim 001-catrineta.conf
 
 `<VirtualHost *:80>`
@@ -23,12 +26,12 @@ $ sudo vim 001-catrineta.conf
 
 `</VirtualHost>`
 
-2. Create alias for conf
+3. Create alias for conf
 $ sudo a2ensite 001-catrineta.conf 
 
-3. Create dns
+4. Create dns
 $ sudo vim /etc/hosts 
 127.0.1.1	catrineta.intra
 
-4. Restart apache
+5. Restart apache
 $ sudo service apache2 reload
