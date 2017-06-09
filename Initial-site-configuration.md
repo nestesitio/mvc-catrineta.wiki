@@ -26,5 +26,9 @@ $ sudo vim 001-catrineta.conf
 2. Create alias for conf
 $ sudo a2ensite 001-catrineta.conf 
 
-3. Restart apache
+3. Create dns
+$ sudo vim /etc/hosts 
+127.0.1.1	catrineta.intra
+
+4. Restart apache
 $ sudo service apache2 reload
