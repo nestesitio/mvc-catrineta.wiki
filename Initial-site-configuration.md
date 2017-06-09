@@ -1,8 +1,11 @@
 # Initial setup
-## Virtual host
+
+## Git clone
 
 1. Git clone your project
 git clone https://github.com/nestesitio/mvc-catrineta.git catrineta/
+
+## Virtual host
 
 2. Create apache conf file in /etc/apache2/sites-available/
 $ sudo vim 001-catrineta.conf
