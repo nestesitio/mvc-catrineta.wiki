@@ -1,3 +1,11 @@
+### How to Use PSR-4 Autoloading
+https://experiencehq.net/articles/how-and-when-to-use-psr-4-autoloading-in-your-craft-plugins
+
+1. Namespacing your classes.
+2. Telling Composer where to find your classes.
+3. Generating the Composer autoloader.
+4. Using the Composer autoloader in your plugin.
+
 ### HTML5 Gantt
 HTML5 Gantt chart control that lets you display a timeline for a hierarchy of tasks and milestones. Task dependencies, drag and drop support, inline task creating, custom CSS themes. Sample PHP/JavaScript project available for download.
 https://code.daypilot.org/93862/html5-gantt-chart
