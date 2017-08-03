@@ -18,3 +18,33 @@ MyCollab is a multi-purpose solution which features tools for customer relations
 http://qdpm.net/index.php
 Free project management tool for small team
 qdPM is a free web-based project management tool suitable for a small team working on multiple projects. It is fully configurable. You can easy manage Projects, Tasks and People. Customers interact using a Ticket System that is integrated into Task management.
+
+class Twig
+{
+    /**
+     * Calls autoloader for twig
+     */
+    function __construct()
+    {
+        Twig_Autoloader::register();
+        
+        $this->viewsFolder = $_SERVER['DOCUMENT_ROOT'] . '/Views/';
+        $this->cacheFolder = $_SERVER['DOCUMENT_ROOT'] . '/Storage/cache/';
+        
+        if (!file_exists($this->viewsFolder)) {
+            die("Views Folder not Found");
+        }
+        
+        FolderUtils::CreateFolder($this->cacheFolder);
+        
+        
+        $loader = new Twig_Loader_Filesystem($this->viewsFolder);
+        $this->twig = new Twig_Environment($loader, array(
+            //'cache' => $this->cacheFolder,
+            'cache' => false,
+            'debug' => true,
+        ));
+        
+        $this->twig->addExtension(new Twig_Extension_Debug());
+    }
+}
