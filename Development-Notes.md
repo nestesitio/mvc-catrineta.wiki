@@ -1,3 +1,8 @@
+### LogDev
+
+class_uses()
+class_parents($class)
+
 ### How to Use PSR-4 Autoloading
 https://experiencehq.net/articles/how-and-when-to-use-psr-4-autoloading-in-your-craft-plugins
 
