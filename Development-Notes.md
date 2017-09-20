@@ -3,6 +3,11 @@
 class_uses()
 class_parents($class)
 
+1. array_map files
+2. get filemtime($filename)
+3. array_map files with $filename
+4. write list
+
 ### How to Use PSR-4 Autoloading
 https://experiencehq.net/articles/how-and-when-to-use-psr-4-autoloading-in-your-craft-plugins
 
